@@ -3,7 +3,8 @@
 **步骤一：下载并启动程序**
 安卓版APP下载地址(大陆可访问)： https://www.lanzous.com/i9nf99a
 
-windows版下载地址(大陆可访问)：https://www.lanzous.com/i9nfnbg，说明：下载解压后，启动v2rayN.exe
+windows版下载地址(大陆可访问)：https://www.lanzous.com/i9nfnbg
+说明：下载解压后，启动v2rayN.exe
 
 
 **步骤二：配置帐号信息并连接**
