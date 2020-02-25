@@ -12,4 +12,5 @@ windows版下载地址(大陆可访问)：https://www.lanzous.com/i9nfnbg
 下面提供一个当前可用的帐号信息，在程序中通过扫码添加即可。
 
 PS：帐号信息不保证长期可用，祝君好运！
-![](图片1.png)
+
+![](https://github.com/0V65CJAB/PublicRepo/blob/master/%E5%9B%BE%E7%89%871.png)
